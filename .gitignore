@@ -1,0 +1,14 @@
+# Ignore ML model files
+*.pkl
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore virtual environment
+venv/
+.env
+
+# Ignore system files
+.DS_Store
+Thumbs.db
